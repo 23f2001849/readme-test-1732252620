@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test README generation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        h1 {
+            text-align: center;
+            padding: 20px;
+        }
+        main {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .error-message {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>Test README generation</h1>
+    <main>
+        <p id="content"></p>
+        <p id="error-message" class="error-message"></p>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let content = document.getElementById('content');
+            let errorMessage = document.getElementById('error-message');
+
+            try {
+                content.innerText = 'This is a test message for the README generation project.';
+            } catch (error) {
+                // Display the error message
+                errorMessage.innerText = 'An error occurred: ' + error.message;
+            }
+        });
+    </script>
+</body>
+</html>
